@@ -1,0 +1,27 @@
+.form-control {
+  border: 2px solid #e0e0e0;
+  border-radius: 15px;
+  padding: 15px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.form-control:focus {
+  border-color: #ff6b9d;
+  box-shadow: 0 0 0 3px rgba(255, 107, 157, 0.1);
+  background: white;
+}
+
+.input-group-text {
+  background: rgba(255, 107, 157, 0.1);
+  border: 2px solid #e0e0e0;
+  border-left: none;
+  color: #ff6b9d;
+  border-radius: 0 15px 15px 0;
+}
+
+.input-group .form-control {
+  border-right: none;
+  border-radius: 15px 0 0 15px;
+}

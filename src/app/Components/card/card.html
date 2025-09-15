@@ -1,0 +1,14 @@
+<div class="card shadow-sm mb-4 border-0 bg-light rounded-4">
+  <div class="card-body">
+    <h5 class="card-title text-danger fw-bold">{{ post.title | longText:53 }}</h5>
+    <p class="card-text text-dark">{{ post.body | longText:250 }}</p>
+    @for (item of post.tags; track $index) {
+        <span class="badge bg-pink text-muted fw-bold me-1">#{{ item }}</span>
+    }
+    <div class="d-flex justify-content-between text-muted mt-3">
+      <small><i class="bi bi-hand-thumbs-up-fill text-danger"></i> {{ post.reactions.likes }} Likes</small>
+      <small><i class="bi bi-hand-thumbs-down-fill text-danger"></i> {{ post.reactions.dislikes }} Dislikes</small>
+      <small><i class="bi bi-eye-fill text-danger"></i> {{ post.views }} Views</small>
+    </div>
+  </div>
+</div>

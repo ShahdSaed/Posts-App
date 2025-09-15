@@ -1,0 +1,8 @@
+<div class="row mb-3">
+    <div class="col-9">
+      <app-input (outputValueToSearchComponent)="valueFromInputComponentToSearchComponent($event)"/>
+    </div>
+    <div class="col-3">
+      <app-button valueFromSearchComponent="{{valueFromInputComponent}}" (outputValueFromButtonComponent)="valueFromButtonComponentToSearchComponent($event)"/>
+    </div>
+  </div>

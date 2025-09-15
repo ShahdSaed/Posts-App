@@ -1,0 +1,4 @@
+<div class="container-fluid mt-3">
+    <app-search (outputValueFromSearchComponentToHomeComponent)="valueFromSearchComponentToPostlistComponent($event)"/>
+    <app-postlist valueFromSearchComponent="{{valueFromSearchComponent}}"/>
+</div>

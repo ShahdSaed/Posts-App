@@ -1,0 +1,7 @@
+<div class="row">
+    @for (item of filteredPosts; track $index) {
+        <div class="col-sm-12 col-md-6 col-lg-4">
+            <app-card [post]="item"/>
+        </div>
+    }
+</div>

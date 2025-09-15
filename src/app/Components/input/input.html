@@ -1,0 +1,12 @@
+<div class="input-group mb-1 shadow-sm rounded-4">
+    <input
+        type="text"
+        class="form-control"
+        placeholder="Search for posts..."
+        [(ngModel)]="valueToSearchComponent"
+        (ngModelChange)="onChange($event)"
+    >
+    <span class="input-group-text">
+        <i class="fas fa-search"></i>
+    </span>
+</div>
